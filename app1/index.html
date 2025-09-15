@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jugadores - Piedra Papel Tijera</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="data:image/x-icon;base64,AAABAAEAEBAQAAEABAAoAQAAFgAAACgAAAAQAAAAIAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAAAAAAAD//wAAKysrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEREREREREREREREREREREREAAAAAAAAREQEREREREBERAQAAAAAQEREBAAAAABAREQEBEAEQEBERAQEQARAQEREBARABEBAREQEBEAEQEBERAQAAAAAQEREBAAAAABAREQEREREREBERAAAAAAAAEREREREREREREREREREREREAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        rel="icon" type="image/x-icon">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Piedra, Papel o Tijera</h1>
+        <section class="join">
+            <div>
+                <label>Nombre jugador 1</label>
+                <input id="name-1" placeholder="Jugador 1">
+                <button id="join-1">Unirse como J1</button>
+            </div>
+            <div>
+                <label>Nombre jugador 2</label>
+                <input id="name-2" placeholder="Jugador 2">
+                <button id="join-2">Unirse como J2</button>
+            </div>
+        </section>
+        <section class="choices">
+            <div class="player" id="p1">
+                <h2>Jugador 1</h2>
+                <div class="buttons">
+                    <button data-player="1" data-choice="rock">🪨 Piedra</button>
+                    <button data-player="1" data-choice="paper">📄 Papel</button>
+                    <button data-player="1" data-choice="scissors">✂️ Tijera</button>
+                </div>
+            </div>
+            <div class="player" id="p2">
+                <h2>Jugador 2</h2>
+                <div class="buttons">
+                    <button data-player="2" data-choice="rock">🪨 Piedra</button>
+                    <button data-player="2" data-choice="paper">📄 Papel</button>
+                    <button data-player="2" data-choice="scissors">✂️ Tijera</button>
+                </div>
+            </div>
+        </section>
+        <p id="status"></p>
+        <div class="actions" id="player-actions" style="display:none"></div>
+        <p>Monitor: abrir <a href="/app2" target="_blank">/app2</a></p>
+    </main>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
